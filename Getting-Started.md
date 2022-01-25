@@ -18,19 +18,19 @@ allprojects {
 add this to your forge build.gradle
 ```gradle
 dependencies {
-    modImplementation "com.withertech:mine_flux-forge:1.2.1"
+    modImplementation "com.withertech:mine_flux-forge:1.2.2"
 }
 ```
 add this to your fabric build.gradle
 ```gradle
 dependencies {
-    modImplementation "com.withertech:mine_flux-fabric:1.2.1"
+    modImplementation "com.withertech:mine_flux-fabric:1.2.2"
 }
 ```
 add this to your common build.gradle
 ```gradle
 dependencies {
-    modImplementation "com.withertech:mine_flux:1.2.1"
+    modImplementation "com.withertech:mine_flux:1.2.2"
 }
 ```
 ## For Fabric Only Mods
@@ -44,7 +44,7 @@ repositories {
     }
 }
 dependencies {
-    modImplementation "com.withertech:mine_flux-fabric:1.2.1"
+    modImplementation "com.withertech:mine_flux-fabric:1.2.2"
 }
 ```
 ## For Forge Only Mods
