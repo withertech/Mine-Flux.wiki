@@ -47,3 +47,5 @@ dependencies {
     modImplementation "com.withertech:mine_flux-fabric:1.2.1"
 }
 ```
+## For Forge Only Mods
+there really is no point in using this if you only support forge because Mine Flux for forge just wraps forge energy and on forge you can just use forge energy and it will work
