@@ -7,10 +7,7 @@ add this to your root build.gradle
 ```gradle
 allprojects {
     repositories {
-        maven {
-            url = "http://maven.withertech.com/repository/withertech/"
-            allowInsecureProtocol = true
-        }
+        maven { url "https://maven.withertech.com/repository/withertech/" }
     }
 }
 
@@ -38,10 +35,7 @@ add this to your build.gradle
 ```gradle
 repositories {
     maven { url "https://maven.architectury.dev/" }
-    maven {
-        url = "http://maven.withertech.com/repository/withertech/"
-        allowInsecureProtocol = true
-    }
+    maven { url "https://maven.withertech.com/repository/withertech/" }
 }
 dependencies {
     modImplementation "com.withertech:mine_flux-fabric:1.2.2"
